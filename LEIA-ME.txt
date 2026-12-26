@@ -1,0 +1,37 @@
+XADREZ COTRIM — PWA
+====================
+
+Aplicativo web instalável, sem dependências externas.
+Recursos: cinco níveis de dificuldade, jogo local de dois jogadores,
+partida contra computador, dicas, desfazer, reiniciar, girar o tabuleiro,
+peças animadas, tema claro/escuro, salvamento automático e uso offline.
+
+INSTALAR
+------
+1. Hospede todos os arquivos desta pasta (incluindo icons/ e fonts/) em
+   um serviço HTTPS de sites estáticos, como GitHub Pages.
+   Não mova index.html, manifest.webmanifest ou sw.js para subpastas separadas.
+2. Abra o endereço HTTPS no Chrome do Android ou Safari do iPhone.
+3. Aguarde aparecer "Pronto para jogar offline".
+4. Android: toque em Instalar no site ou no menu do Chrome (Instalar
+   aplicativo / Adicionar à tela inicial).
+   iPhone: Safari > Compartilhar > Adicionar à Tela de Início.
+5. Abra o ícone instalado. Para testar offline, desligue a internet
+   temporariamente e reabra o aplicativo depois que o cache estiver pronto.
+
+O ZIP não é APK. Abrir index.html diretamente pelo gerenciador de arquivos
+não permite instalar o PWA; um endereço HTTPS é obrigatório em produção.
+
+USO E PRIVACIDADE
+-----------------
+O jogo e o computador rodam no dispositivo. O modo dois jogadores é
+local, no mesmo aparelho. O progresso permanece no armazenamento local
+do navegador; não sincroniza entre dispositivos.
+Limpar dados do navegador pode remover partidas e arquivos offline.
+
+ATUALIZAÇÕES
+------------
+Ao publicar alterações, mude o identificador VERSION em sw.js para
+um novo valor (ex.: xadrez-cotrim-shell-v4). Se houver uma atualização
+aguardando, o aplicativo oferece o botão para atualizar sem apagar
+o progresso armazenado.
